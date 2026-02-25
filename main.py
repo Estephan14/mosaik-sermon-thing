@@ -3,7 +3,7 @@ from yt_dlp import YoutubeDL
 
 # jonathan rocks
 
-MOSAikBLN_CHANNEL_URL = "https://www.youtube.com/@mosaikbln"
+MOSAikBLN_CHANNEL_URL = "https://www.youtube.com/@mosaikbln/videos"
 
 
 def download_srts_for_channel(
@@ -22,7 +22,7 @@ def download_srts_for_channel(
         "convertsubtitles": "srt",
         "keep_subtitles": False,
         "subtitleslangs": ["en"],
-        "outtmpl": str(output_dir / "%(title)s.%(ext)s"),
+        "outtmpl": str(output_dir / "%(upload_date)s-%(id)s-%(title)s.%(ext)s"),
         "quiet": False,
         "ignoreerrors": True,
         "noplaylist": False,
